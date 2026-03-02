@@ -1,0 +1,24 @@
+{
+  "name": "cc-last",
+  "version": "1.0.0",
+  "description": "Analyze which tools Claude Code uses last — closing patterns across your sessions",
+  "type": "module",
+  "bin": {
+    "cc-last": "./cli.mjs"
+  },
+  "scripts": {
+    "start": "node cli.mjs"
+  },
+  "keywords": [
+    "claude-code",
+    "ai",
+    "developer-tools",
+    "analytics",
+    "sessions"
+  ],
+  "author": "yurukusa",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
