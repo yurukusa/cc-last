@@ -1,7 +1,7 @@
 {
   "name": "cc-last",
-  "version": "1.0.0",
-  "description": "Analyze which tools Claude Code uses last — closing patterns across your sessions",
+  "version": "1.0.1",
+  "description": "Analyze which tools Claude Code uses last \u2014 closing patterns across your sessions",
   "type": "module",
   "bin": {
     "cc-last": "./cli.mjs"
